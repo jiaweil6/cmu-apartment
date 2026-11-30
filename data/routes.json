@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-23T21:29:42Z",
-  "serviceDate": "2026-12-01",
+  "generatedAt": "2026-11-30T22:37:26Z",
+  "serviceDate": "2026-12-08",
   "source": "OpenTripPlanner with PRT GTFS S1000171 and OpenStreetMap",
   "apartments": {
     "skyvue": {
@@ -1286,7 +1286,7 @@
         "meters": 2567,
         "minutes": 33.2,
         "geometry": [
-          "iayuFjqxfN?j@?r@?|B?bA?rA?R?N?r@?z@?H?dB?jAAlOB`A?N@P@NPnGP`H?L@L?NT|H@l@Ad@G\\KVOPWRa@^GFKJaBzAIFKFoC`CKHMNqBhB[ZGFIFDNBD@FcGpFoC`CIJIFIFoEpEEN?BCHCJETC\\O|AEFo@|F?HBFA@CVCR@@CDI|@Gp@ANE^AP?JCVAPG~@CL?F?ZAtABJGf@?DBnA?\\?J@v@TSNEr@VD@F@T@JJ@BFV@@HCB??@?BKV?B?BB@@ANQHE@JDDFBPDXHHAND"
+          "iayuFjqxfN?j@?r@?|B?bA?rA?R?N?r@?z@?H?dB?jAAlOB`A?N@P@NHzCBlABd@DlBBz@@\\DxA?L@L?NT|H@l@Ad@G\\KVOPWRa@^GFKJaBzAIFKFoC`CKHMNqBhB[ZGFIFDNBD@FcGpFoC`CIJIFIFoEpEEN?BCHCJETC\\O|AEFo@|F?HBFA@CVCR@@CDI|@Gp@ANE^AP?JCVAPG~@CL?F?ZAtABJGf@?DBnA?\\?J@v@TSNEr@VD@F@T@JJ@BFV@@HCB??@?BKV?B?BB@@ANQHE@JDDFBPDXHHAND"
         ]
       }
     },
